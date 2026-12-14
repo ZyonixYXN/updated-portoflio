@@ -1,0 +1,22 @@
+.weather-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.weather-search input {
+  flex: 1;
+  padding: 12px;
+}
+
+.weather-card {
+  max-width: 400px;
+}
+
+@media (max-width: 600px) {
+
+  .weather-search {
+    flex-direction: column;
+  }
+
+}
