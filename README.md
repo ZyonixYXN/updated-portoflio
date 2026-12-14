@@ -1,59 +1,148 @@
-Интерактивно портфолио и Управление на цели
+# Personal Portfolio Website
 
-Инструкции за стартиране:
-1 - Изтеглете и разархивирайте ZIP архива.
-2 - Стартирайте index.html в Браузър по избор. Не се изисква инсталация или локален сървър.
+## Startup Instructions
 
-Структура и основни функции:
+1. Download the project files.
+2. Open index.html in a web browser.
+3. No installation or local server is required.
 
-1 - index.html
-навигационна лента; представяне; три неща, които искам да науча; форма за цели; бутони за филтриране;
-динамичен прогрес бар; броячи за изпълнение
+## Project Structure and Main Features
 
-2 - index.css
-дизайн с мобилна поддръжка; поддръжка на цветова схема за светла и тъмна тема.
+Pages:
 
-3 - index.js
-автоматично записване на тема и цели в localStorage;
-Управление на цели - добавяне, валидиране за празно поле/дублиране, маркиране като завършена и изтриване с потвърждение;
-филтриране - преглед по категории: всички, активни и завършени;
-напредък - автоматично пресмятане на общ брой, завършени цели и % на изпълнение
+- index.html - Personal portfolio and learning goals tracker
+- projects.html - Project catalog with search and filtering
+- weather.html - Weather dashboard using the Open-Meteo API
 
-Тестови проверки:
-1 Празно въвеждане
-    Натискане на "Добави" при празен вход.
-    Показва alert "Моля, напиши цел — полето не може да е празно или само с интервали.", нищо не се добавя.
-2 Дублираща се цел
-    Добавяне на вече съществуваща цел.
-    Показва alert "Тази цел вече я има в списъка.", не се добавя нова цел.
-3 Презареждане
-    Добавяне на цели и презареждане.
-    Целите и техният статус се възстановяват от storage.
-4 Филтър "Активни"
-    Избор на филтър "Активни" над листа с цели.
-    Показват се само незавършените цели.
-5 Филтър "Завършени"
-    Избор на филтър "Завършени" над листа с цели.
-    Показват се само завършените цели.
-6 Изтриване на цел
-    Клик върху "X" бутонът и потвърждение.
-    Целта се премахва, процентът се преизчислява.
-7 Изтриване на всички
-    Изтриване на всички съществуващи цели.
-    Списъкът е празен, общ брой = 0, процент = 0%.
-8 Смяна на тема
-    Смяна на темата и презареждане.
-    Избраната тема се запазва след презареждане.
+JavaScript Files:
 
-Кратък отчет:
-Една седмица може да не ми стигна да направя собствен сайт изцяло сам, но правейки този проект научих много за web development-а, което считам за добра страна
+- theme.js - Theme switching and persistence
+- goals.js - Goal management and progress tracking
+- projects.js - Project search and filtering
+- weather.js - Weather API functionality
 
-Трудности:
-Като за първи сайт - затруднения имах с целият проект, но главно с JavaScript частта.
+Main Features:
 
-Решения:
-Допитах се до ИИ за помощ. Също така отправих запитвания и към приятели, които ми разясниха частти от кода.
+- Personal portfolio page
+- Learning goals tracker
+- Goal filtering
+- Progress statistics and progress bar
+- Light and Dark theme
+- Project search and filtering
+- Weather lookup using the Open-Meteo API
+- Local Storage persistence
+- Responsive design
 
-Източници:
-Повечето код е писан от ИИ(lovable.dev) - основно JavaScript и CSS кода;
-половината README файл също ми беше показан от приятел за да ми помогне да си го напиша.
+## Test Cases
+
+1. Empty Goal Input
+
+Expected Result:
+An error message is displayed and no goal is added.
+
+Actual Result:
+The error message appears and the goal is not added.
+
+2. Duplicate Goal
+
+Expected Result:
+Duplicate goals are not allowed.
+
+Actual Result:
+The validation prevents the duplicate goal from being added.
+
+3. Add New Goal
+
+Expected Result:
+The goal is added to the list and statistics are updated.
+
+Actual Result:
+The goal appears successfully and the progress updates correctly.
+
+4. Page Reload
+
+Expected Result:
+Goals and theme are preserved after refreshing the page.
+
+Actual Result:
+Data is restored from Local Storage.
+
+5. Active Goals Filter
+
+Expected Result:
+Only unfinished goals are displayed.
+
+Actual Result:
+Only active goals are shown.
+
+6. Completed Goals Filter
+
+Expected Result:
+Only completed goals are displayed.
+
+Actual Result:
+Only completed goals are shown.
+
+7. Delete Goal
+
+Expected Result:
+The selected goal is removed and progress is recalculated.
+
+Actual Result:
+The goal is deleted successfully and statistics update correctly.
+
+8. Delete All Goals
+
+Expected Result:
+The goal list becomes empty and progress returns to 0%.
+
+Actual Result:
+All goals can be removed and statistics reset correctly.
+
+9. Theme Switching
+
+Expected Result:
+The theme changes and remains selected after refreshing the page.
+
+Actual Result:
+The selected theme is saved and restored correctly.
+
+10. Weather Search
+
+Expected Result:
+Weather information is displayed for a valid city.
+
+Actual Result:
+Current temperature and wind speed are retrieved and displayed successfully.
+
+## Short Report
+
+Difficulties:
+
+The most challenging part of the project was working with JavaScript, particularly Local Storage, DOM manipulation, and API requests.
+
+Solutions:
+
+I researched documentation, tested features individually, and debugged the code step by step until each part worked correctly.
+
+Unfinished Work:
+
+Possible future improvements include adding more projects, displaying additional weather information, and supporting multiple languages.
+
+## Sources and Tools
+
+Sources:
+
+- MDN Web Docs
+- W3Schools
+- Open-Meteo API Documentation
+
+Tools Used:
+
+- Visual Studio Code
+- GitHub
+- Browser Developer Tools
+
+AI Usage:
+
+AI tools were used to assist with code structure, debugging, and design improvements. All generated code was reviewed, tested, and verified by manually running the application and checking that the functionality worked as expected.

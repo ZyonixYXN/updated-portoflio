@@ -11,17 +11,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Onest:wght@600;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles/style.css">
-  <script src="scripts/script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="logo">АМ</a>
-      <nav class="nav" aria-label="Основна навигация">
-        <a href="#about">За мен</a>
-        <a href="#learning">Какво уча</a>
-        <a href="#plan">Учебен план</a>
-      </nav>
+      <nav class="nav">
+  <a href="index.html">
+    Начало
+  </a>
+ 
+  <a href="projects.html">
+    Проекти
+  </a>
+ 
+  <a href="weather.html">
+    Време
+  </a>
+</nav>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Смени темата">
         <span id="theme-icon" aria-hidden="true">☾</span>
       </button>
@@ -98,9 +105,11 @@
       </div>
     </section>
 
+    <!-- ===== 2. ИНТЕРАКТИВЕН УЧЕБЕН ПЛАН ===== -->
     <section id="plan" class="container section">
       <h2 class="section-title"><span class="num">03</span> Учебен план</h2>
 
+      <!-- 4. Показване на напредъка. Числата се попълват от JavaScript. -->
       <div class="progress-box card">
         <div class="stats">
           <div class="stat">
@@ -135,17 +144,29 @@
   
       <p id="form-error" class="form-error" aria-live="polite"></p>
 
+      <!-- Бутони за филтриране. data-filter казва на JavaScript кой филтър е това. -->
       <div class="filters" role="group" aria-label="Филтър на целите">
         <button type="button" class="filter-btn active" data-filter="all">Всички</button>
         <button type="button" class="filter-btn" data-filter="active">Активни</button>
         <button type="button" class="filter-btn" data-filter="completed">Завършени</button>
       </div>
 
+      <!-- Списъкът с цели. Попълва се изцяло от JavaScript. -->
       <ul id="goal-list" class="goal-list"></ul>
 
+      <!-- Съобщение при празен списък или празен филтър -->
       <p id="empty-message" class="empty-message" hidden></p>
     </section>
 
   </main>
+  <footer class="site-footer">
+  <div class="container">
+    <p>
+      © 2026 Александър Матев
+    </p>
+  </div>
+</footer>
+  <script src="scripts/theme.js" defer></script>
+  <script src="scripts/goals.js" defer></script>
 </body>
 </html>

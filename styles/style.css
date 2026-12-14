@@ -438,7 +438,7 @@ mark {
   }
 
   .nav {
-    display: none;
+    gap: 10px
   }
 
   .hero {
